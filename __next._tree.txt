@@ -1,0 +1,3 @@
+:HL["/fursa-jobs/_next/static/css/c490c8339a71af1e.css","style"]
+1:[["children",{"s":"__PAGE__","h":160}]]
+0:{"b":"9LfDle1SM5tGBGCm4T5-p","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
