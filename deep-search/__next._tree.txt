@@ -1,4 +1,4 @@
-:HL["/fursa-jobs/_next/static/css/c490c8339a71af1e.css","style"]
+:HL["/fursa-jobs/_next/static/css/44ea8ccc2ddf9575.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"deep-search","h":96,"c":"$Q2"}]]
-0:{"b":"9LfDle1SM5tGBGCm4T5-p","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"Ldrs2_h-9OQ9bF0Kso2wA","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
